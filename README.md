@@ -81,14 +81,13 @@ DreamWheels/
 
 ## 👥 Team Members
 
-* **[Your Name]** — *[Your Role, e.g., Purchase Flow & Main Control Loop]*
-* **[Teammate 1 Name]** — *[Role, e.g., Car Model, Interface & Table Formatting]*
-* **[Teammate 2 Name]** — *[Role, e.g., Menu Inheritance & Input Validation]*
+* **[MD Zahidul Islam]** — *[Purchase Flow & Main Control Loop]*
+* **[Abdullah Tanvir]** — *[Car Model, Interface & Table Formatting]*
+* **[Mehrab Arefin Chowdhury Rafi]** — *[Menu Inheritance & Input Validation]*
 
 ---
 
 ## 🔮 Future Improvements
 
-* Save generated purchase receipts to `.txt` or `.csv` files.
 * Add search and filter options by brand, fuel type, or budget.
 * Upgrade the interface to a desktop GUI using JavaFX or Swing.
