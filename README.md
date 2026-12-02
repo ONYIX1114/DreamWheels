@@ -43,8 +43,8 @@ DreamWheels/
 ### Steps
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/Dream-Wheels.git
-   cd Dream-Wheels
+   git clone https://github.com/<your-username>/DreamWheels.git
+   cd DreamWheels
    ```
 
 2. **Compile the Java files** (make sure the `.java` files are inside the `DreamWheels/` folder to match the package declaration):
